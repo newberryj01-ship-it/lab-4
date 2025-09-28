@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Coffee Purchase</title>
+</head>
+<body>
+  <!-- Navigation Header -->
+  <header>
+    <nav>
+      <a href="index.html">Home</a> |
+      <a href="coffeeinfo.html">Coffee Info</a>
+    </nav>
+  </header>
+
+  <h1>Welcome to Java Junction!</h1>
+  <p>Please select your favorite coffee from our inventory below.</p>
+  <em>Make sure to fill out each form in full before submitting.</em>
+
+  <!-- Coffee Image -->
+  <img src="https://upload.wikimedia.org/wikipedia/commons/4/45/A_small_cup_of_coffee.JPG" alt="Cup of Coffee" width="300">
+
+  <!-- Coffee Form -->
+  <form action="thankyou.html" method="get">
+    <label for="name">Your Name:</label>
+    <input type="text" id="name" name="name" required><br><br>
+
+    <p>Select your coffee flavor(s):</p>
+    <input type="checkbox" id="vanilla" name="coffee" value="Vanilla Latte - $3.50">
+    <label for="vanilla">Vanilla Latte - $3.50</label><br>
+
+    <input type="checkbox" id="hazelnut" name="coffee" value="Hazelnut Brew - $4.00">
+    <label for="hazelnut">Hazelnut Brew - $4.00</label><br>
+
+    <input type="checkbox" id="mocha" name="coffee" value="Mocha Madness - $4.25">
+    <label for="mocha">Mocha Madness - $4.25</label><br>
+
+    <input type="checkbox" id="caramel" name="coffee" value="Caramel Swirl - $3.75">
+    <label for="caramel">Caramel Swirl - $3.75</label><br><br>
+
+    <p>Choose your payment method:</p>
+    <input type="radio" id="visa" name="payment" value="Visa" required>
+    <label for="visa">Visa</label><br>
+
+    <input type="radio" id="discover" name="payment" value="Discover">
+    <label for="discover">Discover</label><br>
+
+    <input type="radio" id="mastercard" name="payment" value="Master Card">
+    <label for="mastercard">Master Card</label><br><br>
+
+    <button type="reset">Reset</button>
+    <button type="submit">Submit</button>
+  </form>
+</body>
+</html>
